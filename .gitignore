@@ -1,0 +1,8 @@
+.env
+venv/
+node_modules/
+backend.log
+frontend.log
+*.zip
+data/
+backend/__pycache__/
